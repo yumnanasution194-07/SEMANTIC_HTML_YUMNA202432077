@@ -1,0 +1,70 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    </header>
+    <article>
+        <h2> Form Pemesanan Kendaraan</h2>
+        <form action="" method="post">
+            <fieldset>
+                <legend>Formulir Pemesanan Kendaraan</legend>
+                <label for="nama">Nama Pemesan:</label>
+                <input type="text" id="nama" name="nama" required>
+                <br>
+
+                <label for="alamat">Alamat Pengiriman:</label>
+                <input type="text" id="alamat" name="alamat" required>
+                <br>
+
+                <label for="telepon">Nomor telepon:</label>
+                <input type="number" id="telepon" name="telepon" required title="Masukkan 12 Digit Angka">
+                <br>
+
+                <label for="tanggal">Tanggal Sewa:</label>
+                <input type="date" id="tanggal" name="tanggal" required>
+                <br>
+
+                <label for="tanggal">Tanggal Pengembalian:</label>
+                <input type="date" id="tanggal" name="tanggal" required>
+                <br>
+
+                <label for="kendaraan">Jenis Kendaraan:</label>
+                <select id="kendaraan" name="kendaraan">
+                    <option value="mobil">Mobil</option>
+                    <option value="motor">Motor</option>
+                </select> 
+                <br>
+
+                <label for="model">Model Kendaraan:</label>
+                <select id="model" name="model">
+                    <option value="Toyota">Toyota</option>
+                    <option value="Corola">Corola</option>
+                    <option value="Porsche">Porsche</option>
+                    <option value="Mercedez">Mercedez</option>
+                    <option value="Matic">Matic</option>
+                </select> 
+                <br>
+
+                <label for="plat">Nomor Plat Kendaraan:</label>
+                <input type="text" id="plat" name="plat">
+                <br>
+
+                <label for="asuransi">Asuransi Tambahan:</label>
+                <input type="checkbox" id="asuransi" name="asuransi">
+                <br>
+
+                <label for="pesan">Pesan:</label>
+                <textarea id="pesan" name="pesan"></textarea>
+                <br>
+
+                <button type="submit">kirim</button>
+            </fieldset>
+        </form>
+        </p>
+    </article>
+</body>
+</html>
